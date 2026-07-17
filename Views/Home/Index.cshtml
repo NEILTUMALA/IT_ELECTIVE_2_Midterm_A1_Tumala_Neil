@@ -1,0 +1,318 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="container my-5">
+    <div class="row align-items-center">
+
+        <!-- Profile Photo Column -->
+        <div class="col-lg-5 text-center">
+            <img src="~/images/profile.jpg" alt="Professional Profile Photo" class="img-fluid rounded-circle shadow-lg border border-4 border-white" style="width: 280px; height: 280px; object-fit: cover;" />
+        </div>
+
+        <!-- Profile Bio Column (Put your name and text here!) -->
+        <div class="col-lg-7">
+            <h1 class="display-4 fw-bold">Neil Tumala</h1>
+            <p class="lead">Aspiring Full-Stack Web Developer</p>
+            <p>Welcome to my portfolio website! Here you can check out my latest work, technical skills, and academic background.</p>
+        </div>
+
+    </div>
+</div>  
+
+<!-- Projects Section -->
+<div class="container my-5">
+    <hr class="my-5" />
+    <h2 class="text-center mb-4 fw-bold">My Projects</h2>
+
+    <div class="row g-4">
+
+        <!-- Project Card 1 -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0 bg-dark text-white">
+                <!-- Card Image (Using a placeholder, you can swap later) -->
+                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500" class="card-img-top" alt="Project 1" style="height: 180px; object-fit: cover;">
+
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title fw-bold">Portfolio Website</h5>
+                    <p class="card-text flex-grow-1">A personal portfolio website built using ASP.NET Core MVC and styled with Bootstrap to showcase my web development journey.</p>
+                    <!-- Bootstrap Button -->
+                    <a href="#" class="btn btn-primary mt-3">View Details</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project Card 2 -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0 bg-dark text-white">
+                <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500" class="card-img-top" alt="Project 2" style="height: 180px; object-fit: cover;">
+
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title fw-bold">Student Management System</h5>
+                    <p class="card-text flex-grow-1">An MVC-based web application designed to handle student enrollment, course grading, and database management.</p>
+                    <!-- Bootstrap Button -->
+                    <a href="#" class="btn btn-outline-light mt-3">View Project</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project Card 3 -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0 bg-dark text-white">
+                <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=500" class="card-img-top" alt="Project 3" style="height: 180px; object-fit: cover;">
+
+                <div class="card-body d-flex flex-column text-white">
+                    <h5 class="card-title fw-bold">E-Commerce App</h5>
+                    <p class="card-text flex-grow-1">A mock shopping portal with a fully functional shopping cart, secure checkout process, and admin control panels.</p>
+                    <!-- Bootstrap Button -->
+                    <a href="#" class="btn btn-outline-light mt-3">GitHub Code</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- Section 2: About Me -->
+<section id="about" class="py-5">
+    <div class="row">
+        <div class="col-12">
+            <h2 class="display-5 fw-bold mb-4 text-dark text-center text-md-start"><i class="bi bi-person-workspace text-primary me-2"></i>About Me</h2>
+        </div>
+        <div class="col-lg-8">
+            <p class="fs-5 text-secondary">
+                Hello! I am Neil Tumala, a passionate developer dedicated to building scalable and clean web applications. My journey into programming started with a profound curiosity about how systems interact behind the scenes, which quickly transformed into a focused educational and career path. Over the past few years, I have worked hard to establish a solid foundation in software engineering principles, specializing in creating sleek, responsive layouts backed by highly optimized back end systems.
+            </p>
+            <p class="fs-5 text-secondary">
+                My educational background includes focusing on Information Technology, where I consistently explore advanced topics like systems architecture, software design patterns, and database management systems. Looking ahead, my primary career goal is to join an innovative engineering team where I can contribute to impactful software solutions and refine my full stack skillset. Outside of writing code, I enjoy staying updated with the latest tech blogs, experimenting with open-source tools, and problem solving through strategy games.
+            </p>
+        </div>
+        <div class="col-lg-4 mt-4 mt-lg-0">
+            <div class="card border-0 bg-light shadow-sm p-4 h-100">
+                <h4 class="fw-bold mb-3">Quick Facts</h4>
+                <ul class="list-unstyled mb-0">
+                    <li class="mb-2"><strong>Degree:</strong> BS in Information Technology</li>
+                    <li class="mb-2"><strong>Focus:</strong> ASP.NET Core & Web Dev</li>
+                    <li class="mb-2"><strong>Key Interests:</strong> Software Architecture, UI/UX</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<hr class="my-5" />
+
+<!-- Section 3: Skills -->
+<section id="skills" class="py-5">
+    <div class="text-center mb-5">
+        <h2 class="display-5 fw-bold text-dark"><i class="bi bi-lightning-charge text-primary me-2"></i>My Skills</h2>
+        <p class="text-secondary">A breakdown of the tools and technologies I utilize to bring projects to life.</p>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-4">
+        <!-- Card 1: Programming Languages -->
+        <div class="col">
+            <div class="card h-100 border-0 shadow-sm text-center p-4">
+                <div class="card-body">
+                    <div class="fs-1 text-primary mb-3"><i class="bi bi-file-earmark-code"></i></div>
+                    <h5 class="card-title fw-bold">Programming Languages</h5>
+                    <p class="card-text text-secondary">C#, JavaScript, Python, C++</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 2: Web Technologies -->
+        <div class="col">
+            <div class="card h-100 border-0 shadow-sm text-center p-4">
+                <div class="card-body">
+                    <div class="fs-1 text-success mb-3"><i class="bi bi-globe"></i></div>
+                    <h5 class="card-title fw-bold">Web Technologies</h5>
+                    <p class="card-text text-secondary">ASP.NET Core MVC, HTML5, CSS3, Bootstrap 5</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 3: Databases -->
+        <div class="col">
+            <div class="card h-100 border-0 shadow-sm text-center p-4">
+                <div class="card-body">
+                    <div class="fs-1 text-warning mb-3"><i class="bi bi-database"></i></div>
+                    <h5 class="card-title fw-bold">Databases</h5>
+                    <p class="card-text text-secondary">SQL Server, MySQL, PostgreSQL</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 4: Development Tools -->
+        <div class="col">
+            <div class="card h-100 border-0 shadow-sm text-center p-4">
+                <div class="card-body">
+                    <div class="fs-1 text-danger mb-3"><i class="bi bi-tools"></i></div>
+                    <h5 class="card-title fw-bold">Development Tools</h5>
+                    <p class="card-text text-secondary">Git, GitHub, Visual Studio, VS Code</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<hr class="my-5" />
+
+<!-- Section 4: Projects -->
+<section id="projects" class="py-5">
+    <div class="text-center mb-5">
+        <h2 class="display-5 fw-bold text-dark"><i class="bi bi-folder-check text-primary me-2"></i>My Projects</h2>
+        <p class="text-secondary">Some of the interactive projects I have designed and built.</p>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <!-- Project 1 -->
+        <div class="col">
+            <div class="card h-100 border-0 shadow-sm">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=500&q=80"
+                     class="card-img-top"
+                     alt="Project 1 Image"
+                     style="height: 200px; object-fit: cover;" />
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title fw-bold">E-Commerce Web Application</h5>
+                    <p class="card-text text-secondary">A fully responsive e-commerce web platform featuring product listings, shopping cart updates, and user registration.</p>
+                    <div class="mb-3 mt-auto">
+                        <span class="badge bg-primary">ASP.NET Core</span>
+                        <span class="badge bg-secondary">SQL Server</span>
+                        <span class="badge bg-info text-dark">Bootstrap</span>
+                    </div>
+                    <button class="btn btn-outline-primary w-100 mt-2" data-bs-toggle="modal" data-bs-target="#projectModal1">View Details</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col">
+            <div class="card h-100 border-0 shadow-sm">
+                <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=500&q=80"
+                     class="card-img-top"
+                     alt="Project 2 Image"
+                     style="height: 200px; object-fit: cover;" />
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title fw-bold">Task Management Board</h5>
+                    <p class="card-text text-secondary">A layout framework designed to assist productivity tracking, project task grouping, and organizational timelines.</p>
+                    <div class="mb-3 mt-auto">
+                        <span class="badge bg-primary">JavaScript</span>
+                        <span class="badge bg-secondary">HTML5/CSS3</span>
+                        <span class="badge bg-info text-dark">Bootstrap</span>
+                    </div>
+                    <button class="btn btn-outline-primary w-100 mt-2" data-bs-toggle="modal" data-bs-target="#projectModal2">View Details</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="col">
+            <div class="card h-100 border-0 shadow-sm">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=500&q=80"
+                     class="card-img-top"
+                     alt="Project 3 Image"
+                     style="height: 200px; object-fit: cover;" />
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title fw-bold">Student Progress Tracker</h5>
+                    <p class="card-text text-secondary">An academic management engine tracking semester grades, course completion rates, and historical analytics charts.</p>
+                    <div class="mb-3 mt-auto">
+                        <span class="badge bg-primary">C#</span>
+                        <span class="badge bg-secondary">Entity Framework</span>
+                        <span class="badge bg-info text-dark">Bootstrap</span>
+                    </div>
+                    <button class="btn btn-outline-primary w-100 mt-2" data-bs-toggle="modal" data-bs-target="#projectModal3">View Details</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Simple Modals for Project "View Details" Buttons -->
+<div class="modal fade" id="projectModal1" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title fw-bold">E-Commerce Web Application</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                Detailed information about the application system database architectures, custom admin interfaces, and integration details.
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="projectModal2" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title fw-bold">Task Management Board</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                Provides modular task swimlanes that dynamically adapt across custom viewport screen breakpoints effortlessly.
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="projectModal3" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title fw-bold">Student Progress Tracker</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                Includes functional data structures built to format statistical course metrics neatly inside tables and visual rows.
+            </div>
+        </div>
+    </div>
+</div>
+
+<hr class="my-5" />
+
+<!-- Section 5: Contact -->
+<section id="contact" class="py-5 mb-5">
+    <div class="row align-items-center">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+            <h2 class="display-5 fw-bold text-dark"><i class="bi bi-telephone-outbound text-primary me-2"></i>Get In Touch</h2>
+            <p class="text-secondary fs-5 mt-3">
+                I am always open to discussing new opportunities, prospective projects, or answering questions. Connect with me across any of these channels!
+            </p>
+            <div class="mt-4">
+                <div class="d-flex align-items-center mb-3">
+                    <span class="fs-4 text-primary me-3"><i class="bi bi-envelope-at"></i></span>
+                    <div>
+                        <small class="text-muted d-block">Email Me</small>
+                        <a href="mailto:tumalaniru@gamil.com" class="text-decoration-none text-dark fw-semibold">tumalaniru@gmail.com</a>
+                    </div>
+                </div>
+                <div class="d-flex align-items-center mb-3">
+                    <span class="fs-4 text-primary me-3"><i class="bi bi-phone"></i></span>
+                    <div>
+                        <small class="text-muted d-block">Mobile Number</small>
+                        <span class="text-dark fw-semibold">+9124141508</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Social Profiles Card & Resume Download Button -->
+        <div class="col-lg-6">
+            <div class="card border-0 shadow-sm p-4 bg-white rounded-3">
+                <h4 class="fw-bold mb-4">My Online Profiles</h4>
+
+                <div class="d-flex flex-column gap-3 mb-4">
+                    <a href="https://github.com/NEILTUMALA" target="_blank" class="btn btn-light text-start py-2 fs-6"><i class="bi bi-github me-3 text-dark"></i> GitHub Profile</a>
+                    <a href="https://linkedin.com" target="_blank" class="btn btn-light text-start py-2 fs-6"><i class="bi bi-linkedin me-3 text-primary"></i> LinkedIn Profile</a>
+                    <a href="https://facebook.com" target="_blank" class="btn btn-light text-start py-2 fs-6"><i class="bi bi-facebook me-3 text-primary"></i> Facebook Profile (Optional)</a>
+                </div>
+
+                <hr class="my-3" />
+
+                <!-- Download Resume Button -->
+                <button class="btn btn-primary w-100 btn-lg py-3"><i class="bi bi-cloud-arrow-down me-2"></i>Download Resume</button>
+            </div>
+        </div>
+    </div>
+</section>

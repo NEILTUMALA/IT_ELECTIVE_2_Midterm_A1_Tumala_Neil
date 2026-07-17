@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "IT_ELECTIVE_2_Midterm_A1_Tumala_Neil/1.0.0": {
+        "runtime": {
+          "IT_ELECTIVE_2_Midterm_A1_Tumala_Neil.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "IT_ELECTIVE_2_Midterm_A1_Tumala_Neil/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
